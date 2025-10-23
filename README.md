@@ -1,5 +1,3 @@
-# Frontend README
-
 ## Overview
 
 This is the frontend application built with Vue 3 and Vite. It provides user authentication and profile management, integrating with the backend API.
